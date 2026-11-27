@@ -1,16 +1,16 @@
 -- ==========================================
 -- 0. REMOÇÃO DE TABELAS EXISTENTES (CASO NECESSÁRIO)
 -- ==========================================
-DROP TABLE IF EXISTS pagamento CASCADE;
-DROP TABLE IF EXISTS item_pedido CASCADE;
-DROP TABLE IF EXISTS pedido CASCADE;
-DROP TABLE IF EXISTS vitrine CASCADE;
-DROP TABLE IF EXISTS estoque CASCADE;
-DROP TABLE IF EXISTS cliente CASCADE;
-DROP TABLE IF EXISTS roupa CASCADE;
-DROP TABLE IF EXISTS colecao CASCADE;
-DROP TABLE IF EXISTS estilo CASCADE;
-DROP TABLE IF EXISTS loja CASCADE;
+--DROP TABLE IF EXISTS pagamento CASCADE;
+--DROP TABLE IF EXISTS item_pedido CASCADE;
+--DROP TABLE IF EXISTS pedido CASCADE;
+--DROP TABLE IF EXISTS vitrine CASCADE;
+--DROP TABLE IF EXISTS estoque CASCADE;
+--DROP TABLE IF EXISTS cliente CASCADE;
+--DROP TABLE IF EXISTS roupa CASCADE;
+--DROP TABLE IF EXISTS colecao CASCADE;
+--DROP TABLE IF EXISTS estilo CASCADE;
+--DROP TABLE IF EXISTS loja CASCADE;
 
 -- ==========================================
 -- 1. TABELA: loja
@@ -324,3 +324,15 @@ FROM
 WHERE
     r.genero = 'Feminino'
 ORDER BY r.preco ASC
+
+--2
+
+SELECT
+    l.nome,
+    l.endereco
+FROM
+    loja l
+ORDER BY l.nome ASC
+
+
+--4
