@@ -336,3 +336,12 @@ ORDER BY l.nome ASC
 
 
 --4
+
+SELECT
+    c.nome,
+    c.email
+FROM
+    cliente c
+INNER JOIN
+ORDER BY c.nome ASC
+
