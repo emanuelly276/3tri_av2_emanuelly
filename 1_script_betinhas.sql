@@ -315,11 +315,12 @@ SELECT * FROM pagamento;
 
 --1
 SELECT
-    nome,
-    tamanho,
-    preco,
-    genero
+    r.nome,
+    r.tamanho,
+    r.preco,
+    r.genero
 FROM
     roupa r  
 WHERE
     r.genero = 'Feminino'
+ORDER BY r.preco ASC
