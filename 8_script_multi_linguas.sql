@@ -395,10 +395,10 @@ ORDER BY u.nome ASC;
 -- Questão 02
 
 SELECT
-    esc.nome_instituicao,
-    esc.email_contato
+    e.nome_instituicao,
+    e.email_contato
 FROM
-    escola esc
+    escola e
 ORDER BY nome_instituicao ASC LIMIT 4;
 
 -- Questão 03
