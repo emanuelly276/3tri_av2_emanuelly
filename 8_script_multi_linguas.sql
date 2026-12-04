@@ -389,7 +389,7 @@ SELECT
 FROM
     usuario u
 WHERE
-    tipo_perfil = 'ESTUDANTE' AND faixa_etaria = 'ADOLESCENTE'
+    u.tipo_perfil = 'ESTUDANTE' AND u.faixa_etaria = 'ADOLESCENTE'
 ORDER BY u.nome ASC;
 
 -- Questão 02
@@ -412,4 +412,4 @@ FROM
 INNER JOIN escola e ON t.fk_escola = e.id_escola
 WHERE 
     e.nome_instituicao = 'Colégio Bilíngue Horizonte'
-ORDER BY nome_turma ASC;
+ORDER BY t.nome_turma ASC;
