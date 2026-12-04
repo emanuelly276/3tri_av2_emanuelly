@@ -379,16 +379,24 @@ SELECT * FROM recomendacao_vocabulario;
 -- 11. Testar tabela reporte_falha_traducao
 SELECT * FROM reporte_falha_traducao;
 
---Questao 01
+-- Questao 01
 
 SELECT
     u.nome,
     u.email,
-    u.faixa_etaria
+    u.faixa_etaria,
+    tipo_perfil
 FROM
     usuario u
 WHERE
-    u.faixa_etaria = 'ADOLESCENTE'
+    tipo_perfil = 'ESTUDANTE' AND faixa_etaria = 'ADOLESCENTE'
 ORDER BY u.nome ASC;
 
+-- Questão 02
 
+SELECT
+    nome_instituicao,
+    email_contato
+FROM
+    escola esc
+ORDER BY nome_instituicao ASC LIMIT 4;
