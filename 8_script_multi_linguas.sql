@@ -385,7 +385,7 @@ SELECT
     u.nome,
     u.email,
     u.faixa_etaria,
-    tipo_perfil
+    u.tipo_perfil
 FROM
     usuario u
 WHERE
@@ -395,8 +395,21 @@ ORDER BY u.nome ASC;
 -- Questão 02
 
 SELECT
-    nome_instituicao,
-    email_contato
+    esc.nome_instituicao,
+    esc.email_contato
 FROM
     escola esc
 ORDER BY nome_instituicao ASC LIMIT 4;
+
+-- Questão 03
+
+SELECT
+    t.nome_turma,
+    t.ano_letivo
+FROM
+    turma t
+
+INNER JOIN escola e ON t.fk_escola = e.id_escola
+WHERE 
+    e.nome_instituicao = 'Colégio Bilíngue Horizonte'
+ORDER BY nome_turma ASC;
